@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Estilos globales para legibilidad */
+body {
+  background-color: #FFF5E1;
+  color: #333;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Botones grandes para la accesibilidad */
+.btn-large {
+  @apply px-8 py-4 text-2xl font-bold rounded-2xl shadow-lg transition-transform transform active:scale-95;
+}
